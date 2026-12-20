@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
-  "description": "This dataset contains fNIRS hyperscanning recordings from 40 healthy adults (20 dyads) in the UK and US, who viewed live and static faces during online video interactions. The data are oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system. The release is a BIDS-NIRS (SNIRF) conversion of the original Dryad deposit. It supports research on the neural correlates of face processing in videoconferencing.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Optical densities were converted to HbO and HbR concentrations with the modified Beer-Lambert law in the manufacturer's software. The sampling rate was about 12.3 Hz. Dyads were recorded at Yale and UCL during a face viewing task.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 40 healthy adults (20 dyads) who viewed live and static faces during online videoconference-style interactions between the UK and the US. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support investigation of the neural correlates of face processing in online interactions.",
+  "methods_description": "Data were collected with a multichannel continuous-wave fNIRS system (Shimadzu LABNIRS; wavelengths 780, 805 and 830 nm; ~12.3 Hz sampling) in UK-US dyads performing a face-viewing task. Optical densities were converted to HbO and HbR with the modified Beer-Lambert law using the system's built-in software.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -44,10 +44,9 @@
       "term": "social interaction"
     },
     {
-      "term": "Hemoglobins",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -125,5 +124,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ec04bf9813fab5b299ef484484a32d220a41b2e77bcce20f86cef0b57e961cf"
+  "source_hash": "736885bb47109c529991a198c279b3b826821dbe41570597750320885bef89be"
 }
