@@ -1,0 +1,361 @@
+{
+ "id": "dryad_10_5061_dryad_2ngf1vj10",
+ "qc_version": "qc-1",
+ "n_recordings": 179,
+ "n_read": 179,
+ "channels_per_recording": {
+  "152": 3,
+  "176": 17,
+  "256": 96,
+  "268": 63
+ },
+ "n_subjects": 40,
+ "recordings_per_subject": {
+  "1": 20,
+  "6": 1,
+  "7": 1,
+  "8": 16,
+  "9": 2
+ },
+ "channels_per_subject_max": {
+  "152": 3,
+  "176": 17,
+  "256": 12,
+  "268": 8
+ },
+ "sources_used": {
+  "76": 3,
+  "88": 17,
+  "128": 96,
+  "134": 63
+ },
+ "detectors_used": {
+  "76": 3,
+  "88": 17,
+  "128": 96,
+  "134": 63
+ },
+ "sd_pairs": {
+  "76": 3,
+  "88": 17,
+  "128": 96,
+  "134": 63
+ },
+ "wavelengths": {
+  "780,805,830": 179
+ },
+ "channel_types_total": {
+  "hbo": 22454,
+  "hbr": 22454
+ },
+ "channel_type_sets": {
+  "hbo:88,hbr:88": 17,
+  "hbo:76,hbr:76": 3,
+  "hbo:128,hbr:128": 96,
+  "hbo:134,hbr:134": 63
+ },
+ "short_pairs": {
+  "0": 179
+ },
+ "short_how": {
+  "3D distance < 15 mm": 179
+ },
+ "layout_signatures": 4,
+ "layout_main_share": 0.536,
+ "outlier_recordings": [
+  {
+   "file": "sub-CLS11/nirs/sub-CLS11_task-faceviewing_nirs.snirf",
+   "subject": "CLS11",
+   "why": [
+    "signal SD outlier (z=4.62)"
+   ]
+  },
+  {
+   "file": "sub-CLS12/nirs/sub-CLS12_task-faceviewing_nirs.snirf",
+   "subject": "CLS12",
+   "why": [
+    "low cardiac power (z=-4.69)"
+   ]
+  },
+  {
+   "file": "sub-CLS19/nirs/sub-CLS19_task-faceviewing_nirs.snirf",
+   "subject": "CLS19",
+   "why": [
+    "signal SD outlier (z=5.37)"
+   ]
+  },
+  {
+   "file": "sub-CLS20/nirs/sub-CLS20_task-faceviewing_nirs.snirf",
+   "subject": "CLS20",
+   "why": [
+    "signal SD outlier (z=4.53)"
+   ]
+  },
+  {
+   "file": "sub-CLS23/nirs/sub-CLS23_task-faceviewing_nirs.snirf",
+   "subject": "CLS23",
+   "why": [
+    "signal SD outlier (z=4.34)"
+   ]
+  },
+  {
+   "file": "sub-CLS24/nirs/sub-CLS24_task-faceviewing_nirs.snirf",
+   "subject": "CLS24",
+   "why": [
+    "signal SD outlier (z=4.26)"
+   ]
+  },
+  {
+   "file": "sub-CLS25/nirs/sub-CLS25_task-faceviewing_nirs.snirf",
+   "subject": "CLS25",
+   "why": [
+    "signal SD outlier (z=4.0)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-1_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=4.15)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-2_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=3.87)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-3_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=3.87)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-4_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=4.41)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-5_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "low cardiac power (z=-3.72)",
+    "signal SD outlier (z=4.49)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-6_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=4.23)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-7_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=4.26)"
+   ]
+  },
+  {
+   "file": "sub-leS17/nirs/sub-leS17_task-faceviewing_run-8_nirs.snirf",
+   "subject": "leS17",
+   "why": [
+    "signal SD outlier (z=4.21)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-1_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-7.25)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-2_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-6.34)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-3_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-5.82)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-4_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-5.69)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-5_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-6.27)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-6_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-5.57)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-7_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-6.19)"
+   ]
+  },
+  {
+   "file": "sub-leS19/nirs/sub-leS19_task-faceviewing_run-8_nirs.snirf",
+   "subject": "leS19",
+   "why": [
+    "low cardiac power (z=-6.6)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-1_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-4.01)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-2_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-3.82)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-3_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-3.84)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-4_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-3.91)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-6_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-4.48)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-7_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-3.67)"
+   ]
+  },
+  {
+   "file": "sub-leS20/nirs/sub-leS20_task-faceviewing_run-8_nirs.snirf",
+   "subject": "leS20",
+   "why": [
+    "low cardiac power (z=-3.54)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-1_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.34)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-2_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.29)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-3_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.29)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-4_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.28)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-5_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.31)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-6_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.26)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-7_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.16)"
+   ]
+  },
+  {
+   "file": "sub-leS21/nirs/sub-leS21_task-faceviewing_run-8_nirs.snirf",
+   "subject": "leS21",
+   "why": [
+    "signal SD outlier (z=4.22)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 38,
+ "outlier_subjects": [
+  {
+   "subject": "leS19",
+   "z_sci": null,
+   "z_cardiac": -3.95
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 44908,
+  "pct_channels_flat_gt50": 0.067,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.267,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.224177,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "4 channel layouts; main layout in 54% of recordings; 83 recordings differ (83 with another channel count); 0 subjects have >1 layout",
+  "4 different channel-type mixes across recordings"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

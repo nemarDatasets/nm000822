@@ -1,0 +1,111 @@
+{
+ "base": "cb3c7628a03a4514e48f7940e4a7c6a1395042f7",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "followups": [
+  {
+   "base": "83b23716d598ccc9852445cb8806c26aa52326b8",
+   "code_version": "dbb9be6aa28cdee0652d05c4766d52027fec9731 manifest_sha256=4c296401339923f537ff119dcdd311b0abc12c0e28631a5e483c8828e236731e",
+   "inputs": {
+    "C": {
+     "base": "83b23716d598ccc9852445cb8806c26aa52326b8",
+     "json_sha256": "dd60894ad12c2f69bec7587c2dc94223fce5354c7d146fdc98fe2f40ea910466",
+     "path": "<WORK_DIR>",
+     "ready_sha256": "427ce9fcc64441060a18939ad83f9a1b0572d29b005683d7539a85c30616d99c"
+    }
+   },
+   "payloads_added": [
+    "C"
+   ],
+   "payloads_refused": {
+    "D": "already added by an earlier wave DCE commit (code/track2/wave_dce.json lists it): never added again"
+   },
+   "payloads_skipped": {},
+   "record_sha256_before": "98cdff5acfed6d128de8643534de9802107b582e012060592516b619d5364f46",
+   "results": {
+    "C": {
+     "codes_added": 4,
+     "column": "trial_type",
+     "evidence": [
+      {
+       "code": "*",
+       "finding": "event_codes status not_stated; mapped 0; papers: 10.1162/imag.a.1101 (deposit_txt); 10.5061/dryad.2ngf1vj10 (deposit_txt)",
+       "quote": "",
+       "source": "audit317/paper_montage_1111/evidence/nm000822.json (paper round, miner E1)"
+      }
+     ],
+     "existing_differs": 0,
+     "files_changed": [
+      "task-faceviewing_events.json"
+     ],
+     "n_levels": 4,
+     "payload_base": "83b23716d598ccc9852445cb8806c26aa52326b8",
+     "per_file": [
+      {
+       "codes_added": 4,
+       "file": "task-faceviewing_events.json",
+       "how": "Levels added"
+      }
+     ],
+     "status": "added",
+     "unmapped": [
+      "2",
+      "576",
+      "578",
+      "1088"
+     ]
+    }
+   },
+   "rule": "additions only, the rules of the first wave DCE commit; only payload kinds that this record does not list as added (payloads_added of the first commit and of every earlier follow-up entry); a kind already added is refused, never added again or overwritten",
+   "wave": "DCE2",
+   "written_by": "fnirs_bids.track2_dce build-dce --followup (private NEMAR enrichment, Track 2 wave DCE follow-up)"
+  }
+ ],
+ "inputs": {
+  "D": {
+   "base_commit": "cb3c7628a03a4514e48f7940e4a7c6a1395042f7",
+   "code_manifest_sha256": "6486f7cdbba2aabb4a1b485a612bd26358109677ec6a7774200f04aba7e8c94d",
+   "code_version": "geomd0_v13",
+   "files_sha256": {
+    "derivatives/fnirs-montage/README.md": "1ab59484e5a248cdfbe30728db8b1bb2dcc9a6dd4fbcbf5365f370f46cab48fc",
+    "derivatives/fnirs-montage/dataset_description.json": "7edc3f5dad1bb02a6aa2cb43d42b5a265bd9b78b009bb19502fc4d50206ed982",
+    "derivatives/fnirs-montage/montage_recordings.tsv": "2d30aa1ec84bb78782ffba625d8cc7ac44296caaffd7cc6604cdd2464b8c2e24",
+    "derivatives/fnirs-montage/montages.tsv": "93e99c72af302003b9709f886ee2ca311c1d09861d26312fb241a75c9234782b",
+    "derivatives/fnirs-montage/paper_placements.json": "6e818ff520508e6b5ab8bb8ba39180075cc07b159cee5c5aa0f7c607cc055f9c",
+    "derivatives/fnirs-montage/paper_placements.tsv": "8804563ea47d68b8dc7359f6c3849085fbaee1720c7d74754e9b33f3ec6ab704"
+   },
+   "manifest_sha256": "a8e51ede6efa4394313a060c68be1205c88d247ba3d5a2153ea8a36a9be28193",
+   "path": "<WORK_DIR>",
+   "qa": {
+    "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "<WORK_DIR>",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "ready_sha256": "a7492e384c6da0b63dd1e6c986152db5e0c129abe38edec85797be6cff4b9b5f"
+  }
+ },
+ "payloads_added": [
+  "D"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "D": {
+   "base_commit": "cb3c7628a03a4514e48f7940e4a7c6a1395042f7",
+   "bytes": 21973,
+   "code_version": "geomd0_v13",
+   "n_files": 6,
+   "qa": {
+    "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "<WORK_DIR>",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "status": "added",
+   "tiers_written": [
+    "T7p"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}

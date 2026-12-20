@@ -1,0 +1,355 @@
+{
+ "nm": "nm000822",
+ "written_utc": "2026-11-08T16:54:36Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000822",
+  "branch": "main",
+  "sha": "0e65b92e71d2830231b2b300495ef5df5a5babc8",
+  "commit_date": "2026-11-05T21:01:29+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:27:33Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1162/imag.a.1101",
+  "title": "Investigating face processing in online interactions via UK–US hyperscanning using fNIRS",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf",
+  "indexed_text": "text/nm000822__0.txt",
+  "kind": "paper",
+  "first_author": "Uzair Hakim",
+  "year": 2025,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000822.txt",
+  "meta": "text/nm000822.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Dryad record 'Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS'",
+    "deposit": "ReferencesAndLinks doi:10.5061/dryad.2ngf1vj10 and doi:10.1162/imag.a.1101",
+    "quote": "fNIRS Data were collected via a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan).",
+    "location": "record > description (TechnicalInfo)",
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.2ngf1vj10 [repository record (DataCite / repository API + attached release documents); paper doi:10.5061/dryad.2ngf1vj10; record > description (TechnicalInfo), paragraph 5 of text/nm000822__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "40 participants (20 dyads)",
+    "deposit": "40 sub-* folders",
+    "quote": "Forty participants (20 dyads) engaged in online sessions where they viewed either dynamic video feeds or static images of their partners’ faces.",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 1, paragraph 1 of text/nm000822__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "online live vs static face viewing",
+    "deposit": "TaskName faceviewing, 179 recordings",
+    "quote": "Forty participants (20 dyads) engaged in online sessions where they viewed either dynamic video feeds or static images of their partners’ faces.",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 1, paragraph 1 of text/nm000822__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "Shimadzu LABNIRS at both sites, 780/805/830 nm, 8.13 Hz (Yale) and 12.34 Hz (UCL), 134 / 88 channels",
+    "deposit": "8.547 / 8.130 / 12.346 Hz; 128, 134, 88 or 76 channels per file",
+    "quote": "Data were sampled at 8.13 Hz at Yale and 12.34 Hz at UCL.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Hakim U., ..., Tachtsidis I., Hirsch J. (Yale / UCL)",
+    "deposit": "Authors: Hirsch, Joy; Hakim, Uzair; Noah; Zhang; Gunasekara; Hamilton; Pinti; Tachtsidis"
+   },
+   {
+    "what": "dates",
+    "paper": "Imaging Neuroscience 2025/2026",
+    "deposit": "Dryad record 2026"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "Shimadzu",
+    "quote": "Haemodynamic brain data were acquired at both laboratories using Shimadzu LABNIRS systems.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "LABNIRS",
+    "quote": "Haemodynamic brain data were acquired at both laboratories using Shimadzu LABNIRS systems.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "one LABNIRS system per site (Yale and UCL)"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     780,
+     805,
+     830
+    ],
+    "quote": "The LABNIRS systems emit NIR light at three wavelengths, 780, 805, and 830 nm.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": [
+     8.54701,
+     8.13008,
+     12.3457
+    ],
+    "file": "sub-CLS06/nirs/sub-CLS06_task-faceviewing_nirs.json (SamplingFrequency; 3 distinct value(s) over 179 sidecars)"
+   },
+   "paper": {
+    "value": [
+     8.13,
+     12.34
+    ],
+    "quote": "Data were sampled at 8.13 Hz at Yale and 12.34 Hz at UCL.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "8.13 Hz at Yale, 12.34 Hz at UCL (UCL data resampled to the Yale rate for analysis)"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": [
+     128,
+     134,
+     88,
+     76
+    ],
+    "file": "sub-CLS06/nirs/sub-CLS06_task-faceviewing_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": [
+     134,
+     88
+    ],
+    "quote": "The system used at Yale consisted of 40 source– detector pairs, constituting 134 channels cover ing the entire head, whereas the system at UCL used 28 source– detector pairs, constituting 88 channels",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "134 channels at Yale, 88 at UCL; the Dryad record says 128 channels in the Yale files and 76 for three UCL participants"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     30,
+     27.5
+    ],
+    "quote": "Source and detectors were placed 3 cm apart at UCL, whilst Yale used distances of 3 cm for participants with a head circumference greater than 56.5 cm, or 2.75 cm for a head circumference less than 56.5 cm.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "whole head (Yale)",
+     "bilateral temporal, parietal and occipital regions (UCL)"
+    ],
+    "quote": "constituting 134 channels cover ing the entire head, whereas the system at UCL used 28 source– detector pairs, constituting 88 channels covering the bilateral temporal, parietal, and occipital regions",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "cap",
+    "quote": "At UCL, the top of the cap was positioned at Cz of the participant, whilst at Yale the anterior midline optode holder was positioned ~2cm above the nasion.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Cz"
+    ],
+    "quote": "At UCL, the top of the cap was positioned at Cz of the participant, whilst at Yale the anterior midline optode holder was positioned ~2cm above the nasion.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "Cz at UCL; at Yale the anterior midline optode holder ~2 cm above the nasion"
+  },
+  {
+   "fact": "placement.digitized",
+   "deposit": {
+    "value": "no optode coordinates (n/a)",
+    "file": "sub-CLS06/nirs/sub-CLS06_optodes.tsv"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "Registration of optodes to brain anatomy at UCL was achieved by an electromagnetic digitiser ( Polhemus Liberty, n.d.) used to record optode coordinates",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Polhemus Liberty electromagnetic digitiser (UCL); photogrammetry with a Structure IO 3D camera (Yale)",
+    "quote": "Registration of optodes to brain anatomy at UCL was achieved by an electromagnetic digitiser ( Polhemus Liberty, n.d.) || A Structure IO 3D camera was then used to construct a 3D model of the participants head with the fNIRS cap on.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 6, paragraph 22 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 40,
+    "file": "sub-* folders (40); participants.tsv rows 40"
+   },
+   "paper": {
+    "value": 40,
+    "quote": "In total, 40 self- declared healthy participants (20 dyads) participated in the study",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "20 dyads (20 recruited in the US, 20 in the UK); all 40 analysed"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 28.2,
+    "quote": "mean age: 28.2 +/- 8; age range from 18 to 50 years",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 8,
+    "quote": "mean age: 28.2 +/- 8; age range from 18 to 50 years",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "reported as +/- 8"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     18,
+     50
+    ],
+    "quote": "mean age: 28.2 +/- 8; age range from 18 to 50 years",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "mean age: 28.2 +/- 8; age range from 18 to 50 years",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "In total, 40 self- declared healthy participants (20 dyads) participated in the study",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 18 of text/nm000822__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy adults"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Yale University Human Investigation Committee; UCL Research Ethics Committee",
+   "quote": "Ethics approval was granted by the Yale University Human Investigation Committee (HIC#: 1501015178) and the UCL Research Ethics Committee (5975/003).",
+   "location": "page 5",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 19 of text/nm000822__0.txt]"
+  },
+  "protocol_number": {
+   "value": "HIC#: 1501015178 (Yale); 5975/003 (UCL)",
+   "quote": "Ethics approval was granted by the Yale University Human Investigation Committee (HIC#: 1501015178) and the UCL Research Ethics Committee (5975/003).",
+   "location": "page 5",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 19 of text/nm000822__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent",
+   "quote": "All participants provided written informed consent in accordance with institutional guidance.",
+   "location": "page 5",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1162/imag.a.1101; page 5, paragraph 19 of text/nm000822__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS hyperscanning of face processing in online UK-US interactions (Hakim et al. 2025)",
+  "parsed": {
+   "surname": "Hakim",
+   "year": 2025
+  },
+  "document_first_author": "Uzair Hakim",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "enrichment pipeline (paper/report match)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

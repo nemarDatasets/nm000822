@@ -1,0 +1,18 @@
+{
+ "id": "dryad_10_5061_dryad_2ngf1vj10",
+ "cid": "dryad:10.5061/dryad.2ngf1vj10",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "12.9",
+ "participants": "31",
+ "format": "generic:csv",
+ "device": "Shimadzu",
+ "licence": "CC0-1.0",
+ "size_gb": "2.31",
+ "n_files": "5",
+ "bids_compliant": "no",
+ "local_path": "<WORK_DIR>",
+ "title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS."
+}

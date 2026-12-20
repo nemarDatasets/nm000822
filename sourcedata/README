@@ -1,0 +1,9 @@
+# sourcedata of this NEMAR deposit
+
+## Upstream provenance and exclusion record
+
+- Source title: Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.
+- Source DOI / URL: 10.5061/dryad.2ngf1vj10 https://doi.org/10.5061/dryad.2ngf1vj10
+- Licence recorded for this deposit: CC0-1.0; see LICENCE-source.txt.
+- Retained original data files and archives: omitted from `sourcedata/` in this public NEMAR deposit (see `EXCLUDED.tsv` where present) to exclude unscreened archives, workbooks, auxiliary documents/images, and files carrying exact recording dates or local paths. The original upstream files remain archived at the source repository.
+- The BIDS validator does not read `sourcedata/`.

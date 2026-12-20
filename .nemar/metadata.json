@@ -1,0 +1,129 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 40 healthy adults (20 dyads) in the UK and US, who viewed live and static faces during online video interactions. The data are oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system. The release is a BIDS-NIRS (SNIRF) conversion of the original Dryad deposit. It supports research on the neural correlates of face processing in videoconferencing.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Optical densities were converted to HbO and HbR concentrations with the modified Beer-Lambert law in the manufacturer's software. The sampling rate was about 12.3 Hz. Dyads were recorded at Yale and UCL during a face viewing task.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine",
+          "identifier": "https://ror.org/03pnmqc26",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hakim, Uzair": {
+      "orcid": "0000-0001-5967-0146"
+    },
+    "Noah, JA": {},
+    "Zhang, Xian": {},
+    "Gunasekaraa, N.": {},
+    "Hamilton, A.": {},
+    "Pinti, P.": {},
+    "Tachtsidis, Ilias": {}
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "videoconferencing"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.2ngf1vj10",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1162/imag.a.1101",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000822",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000822",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NIH NIMH, R01MH111629"
+    },
+    {
+      "funder_name": "NIH NIMH, R01MH107573"
+    },
+    {
+      "funder_name": "NIH NIMH, R01 MH119430"
+    },
+    {
+      "funder_name": "Yale-UCL Collaborative and the graduate exchange program"
+    },
+    {
+      "funder_name": "Engineering and Physical Sciences Research Council",
+      "award_number": "EP/S021930/1"
+    },
+    {
+      "funder_name": "Wellcome Trust",
+      "award_number": "212979/Z/18/Z"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "1R01MH111629-01"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "1R01MH107573-01A1"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "1R01MH119430-01"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "4.19 GB (365 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "8ec04bf9813fab5b299ef484484a32d220a41b2e77bcce20f86cef0b57e961cf"
+}

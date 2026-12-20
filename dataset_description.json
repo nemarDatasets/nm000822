@@ -1,0 +1,55 @@
+{
+  "Name": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Hirsch, Joy",
+    "Hakim, Uzair",
+    "Noah, JA",
+    "Zhang, Xian",
+    "Gunasekaraa, N.",
+    "Hamilton, A.",
+    "Pinti, P.",
+    "Tachtsidis, Ilias"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.2ngf1vj10",
+    "https://doi.org/10.1162/imag.a.1101"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1162_imag.a.1101.txt) says: \"fNIRS data were converted from optical densities to HbO2 and HHb using the modified Beer–Lambert Law ( Matcher et al., 1995) using the Shimadzu LABNIRS in-built software.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "2d263f964f",
+      "CodeURL": "https://github.com/nemarDatasets/nm000822/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5061/dryad.2ngf1vj10",
+      "URL": "https://doi.org/10.5061/dryad.2ngf1vj10",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1162/imag.a.1101).",
+  "EthicsApprovals": [
+    "Ethics approval was granted by the Yale University Human Investigation Committee (HIC#: 1501015178) and the UCL Research Ethics Committee (5975/003)."
+  ],
+  "Funding": [
+    "Engineering and Physical Sciences Research Council, EP/S021930/1",
+    "Wellcome Trust, 212979/Z/18/Z",
+    "National Institute of Mental Health, 1R01MH111629-01",
+    "National Institute of Mental Health, 1R01MH107573-01A1",
+    "National Institute of Mental Health, 1R01MH119430-01",
+    "NIH NIMH, R01MH111629",
+    "NIH NIMH, R01MH107573",
+    "NIH NIMH, R01 MH119430",
+    "Yale-UCL Collaborative and the graduate exchange program"
+  ],
+  "Version": "1.0.18"
+}
