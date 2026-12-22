@@ -1,3 +1,7 @@
+1.0.21	2026-12-22
+	- README.md: reworded the sentence on processing state, so that the haemoglobin values are not read as raw recordings.
+	- Regenerated derivatives/neuralreport/ for this version. Recordings are unchanged.
+
 1.0.20	2026-12-22
 	- LICENSE is now the unmodified SPDX text of CC0-1.0, without an added first line.
 	- README.md: added the condition key and run order from the source, the sampling rate and channel layout per participant group, where each event code occurs, and the likely haemoglobin unit.

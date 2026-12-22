@@ -4,7 +4,7 @@ fNIRS hyperscanning during live and video-mediated face viewing in adult dyads r
 
 ## Dataset type: derivative
 
-The release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities, so `DatasetType` is `derivative`. The paper states that optical densities were converted with the modified Beer-Lambert law in the Shimadzu LABNIRS software. The source README describes the released files as "raw, unprocessed data", which we read as no processing after that conversion; the filtering and global mean removal reported in the paper belong to its analysis. The released values are unchanged.
+The release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities, so `DatasetType` is `derivative`. The paper states that optical densities were converted with the modified Beer-Lambert law in the Shimadzu LABNIRS software. The source README calls the released files unprocessed, which we read as no processing after that conversion; the filtering and global mean removal reported in the paper belong to its analysis. The released values are unchanged.
 
 ## Contents
 
