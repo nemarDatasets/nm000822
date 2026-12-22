@@ -1,3 +1,6 @@
+1.0.23	2026-12-22
+	- Regenerated derivatives/neuralreport/ after the metadata edit in 1.0.22. Recordings are unchanged.
+
 1.0.22	2026-12-22
 	- README.md and SourceDatasets: corrected the cited Dryad version of 10.5061/dryad.2ngf1vj10 from 1 to 6, the number reported by the Dryad API and DataCite. Recordings are unchanged.
 
