@@ -17,8 +17,8 @@ The release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentrat
 
 | Site | Recordings | Channels per recording (rows in `*_channels.tsv`) | Sampling frequency (Hz, from the SNIRF time vector) |
 |---|---|---|---|
-| UCL | 20 | 152 (3 recordings), 176 (17) | 12.346 |
-| Yale | 96 | 256, 257, 258 | 8.547 |
+| UCL | 20 | 152 (3 recordings), 176 (17) | 12.346 (12.35) |
+| Yale | 96 | 256, 257, 258 | 8.547 (8.55) |
 | Yale | 63 | 268, 269, 270, 271, 273, 274, 278, 279, 281 | 8.130 |
 
 The paper reports 8.13 Hz at Yale and 12.34 Hz at UCL. The released time columns of 96 Yale recordings give 8.547 Hz; the source does not explain the difference.
