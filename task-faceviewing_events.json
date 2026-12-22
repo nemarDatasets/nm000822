@@ -8,15 +8,15 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Trigger code from column 2 (flag) of the source CSV, described by the source README as the onset of a task condition. The codes do not identify the condition; see README.md.",
     "Levels": {
-      "2": "meaning not stated in the source",
-      "576": "meaning not stated in the source",
-      "578": "meaning not stated in the source",
-      "1088": "meaning not stated in the source"
+      "2": "First sample of the recording; not defined by the source",
+      "576": "Task trigger at UCL; condition not encoded",
+      "578": "First sample of the recording (one UCL recording); not defined by the source",
+      "1088": "Task trigger at Yale; condition not encoded"
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Constant 1.0, set by the conversion for every event; carries no information"
   }
 }

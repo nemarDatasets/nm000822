@@ -1,9 +1,18 @@
+1.0.20	2026-12-22
+	- LICENSE is now the unmodified SPDX text of CC0-1.0, without an added first line.
+	- README.md: added the condition key and run order from the source, the sampling rate and channel layout per participant group, where each event code occurs, and the likely haemoglobin unit.
+	- README.md: corrected two statements. The source does describe the files as unprocessed, and the runs of sub-leS17 and sub-leS24 are not in time order.
+	- task-faceviewing_events.json describes the four event codes. Recordings and events.tsv files are unchanged.
+	- CHANGES: repaired the 1.0.19 entry, which was cut off and joined to 1.0.18.
+
 1.0.19	2026-12-22
-  - Rewrote the README from the deposited files: channel counts and sampling rates per site, event codes, run counts and scope.
-  - Set channels.tsv units to n/a: neither the source nor the paper states the haemoglobin unit. Signal values are unchanged.
-  - Removed the code/ folder, the derivatives/fnirs-montage/ folder and the paper text copy under sourcedata/.
-  - Removed converter-internal FactsProvenance from 179 *_nirs.json sidecars and cleaned GeneratedBy.
-  - The LICENSE file with the CC0-1.0 text is present (it was added after the 1.0.18	2026-12-20
+	- Rewrote the README from the deposited files: channel counts and sampling rates per site, event codes, run counts and scope.
+	- Set channels.tsv units to n/a: neither the source nor the paper states the haemoglobin unit. Signal values are unchanged.
+	- Removed the code/ folder, the derivatives/fnirs-montage/ folder and the paper text copy under sourcedata/.
+	- Removed converter-internal FactsProvenance from 179 *_nirs.json sidecars and cleaned GeneratedBy.
+	- Added the LICENSE file with the CC0-1.0 text after the 1.0.18 entry below.
+
+1.0.18	2026-12-20
 	- Republished main from a clean history without the earlier PDF and PNG entries; recordings unchanged.
 	- Set version 1.0.18 and renamed README to README.md.
 
