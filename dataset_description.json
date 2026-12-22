@@ -32,7 +32,7 @@
     {
       "DOI": "10.5061/dryad.2ngf1vj10",
       "URL": "https://doi.org/10.5061/dryad.2ngf1vj10",
-      "Version": "1"
+      "Version": "6"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1162/imag.a.1101).",
@@ -50,5 +50,5 @@
     "NIH NIMH, R01 MH119430",
     "Yale-UCL Collaborative and the graduate exchange program"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

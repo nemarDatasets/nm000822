@@ -1,3 +1,6 @@
+1.0.22	2026-12-22
+	- README.md and SourceDatasets: corrected the cited Dryad version of 10.5061/dryad.2ngf1vj10 from 1 to 6, the number reported by the Dryad API and DataCite. Recordings are unchanged.
+
 1.0.21	2026-12-22
 	- README.md: reworded the sentence on processing state, so that the haemoglobin values are not read as raw recordings.
 	- Regenerated derivatives/neuralreport/ for this version. Recordings are unchanged.

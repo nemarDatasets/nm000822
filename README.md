@@ -101,7 +101,7 @@ The converted tables carry no source-detector pair list and no positions. Source
 
 ## Source and citation
 
-Hirsch, Joy; Hakim, Uzair; Noah, JA; Zhang, Xian; Gunasekaraa, N.; Hamilton, A.; Pinti, P.; Tachtsidis, Ilias. "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS." Dryad, version 1. https://doi.org/10.5061/dryad.2ngf1vj10
+Hirsch, Joy; Hakim, Uzair; Noah, JA; Zhang, Xian; Gunasekaraa, N.; Hamilton, A.; Pinti, P.; Tachtsidis, Ilias. "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS." Dryad, version 6. https://doi.org/10.5061/dryad.2ngf1vj10
 
 Associated paper: Investigating face processing in online interactions via UK-US hyperscanning using fNIRS. Imaging Neuroscience. https://doi.org/10.1162/imag.a.1101
 
