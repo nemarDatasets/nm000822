@@ -1,9 +1,0 @@
-Paper: Investigating face processing in online interactions via UK–US hyperscanning using fNIRS
-DOI: https://doi.org/10.1162/imag.a.1101
-Journal / year: Imaging Neuroscience 2025
-File: 10.1162_imag.a.1101.pdf (sha256 ab2a9eedcf610e93042ed0d47607b8c397feafd8312ee254fb2f4b48863a9431, 1460030 bytes)
-Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC12836396.1/PMC12836396.1.pdf)
-Version: publishedVersion (PMC)
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC12836396.1/PMC12836396.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:29:26Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

@@ -6,56 +6,6 @@
   "NIRSDetectorOptodeCount": 76,
   "RecordingDuration": 1636.12,
   "RecordingType": "continuous",
-  "FactsProvenance": {
-    "device": {
-      "Value": "Shimadzu LABNIRS",
-      "Confidence": "stated",
-      "Source": "a release file (.md)",
-      "Quote": "fNIRS Data were collected via a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan).",
-      "Note": "Paper (Hakim et al. 2025 Imaging Neuroscience, doi:10.1162/imag.a.1101, PMC12836396): \"Each site uses the Shimadzu LABNIRS system.\""
-    },
-    "hb_unit": {
-      "Value": "mM*cm",
-      "Confidence": "derived-from-data",
-      "Source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/dryad_10_5061_dryad_2ngf1vj10.md)",
-      "Quote": "T1 n/a (release has Hb text exports only, no OMM/raw). T2 HbO range5-95 0.032 -> mM*cm /18 cm = 1.8 uM (in range); mM = 32 uM (10x above the 3 uM upper bound); HbO cardiac-band p-p 0.0238 -> mM*cm 1.3 uM, mM 24 uM (no clear cardiac peak at 8.13 Hz: band noise, used only as an upper bound). Median |x| 0.0213 matches the brochure raw-signal example (+-0.06 mM cm). T3 n/a: the converted files carry no optode positions and the two stated distances (27.5 / 30 mm) differ by 9 % only. T4 HbO/HbR std ratio 1.11, corr -0.84.",
-      "Note": "Decision mM*cm (medium): read as mM the slow-wave fluctuations would be ~32 uM, 10x above the physiological range; as mM*cm (concentration x optical path) they are 1.8 uM, in range, and they match the Shimadzu brochure example scale. Test 3 impossible (no positions) -> medium by the rule, but data and manufacturer convention agree. Candidates: mM*cm (Shimadzu convention); mM (if the lab converter divided by path length)."
-    },
-    "wavelengths": {
-      "Value": [
-        780,
-        805,
-        830
-      ],
-      "Confidence": "paper",
-      "Source": "https://doi.org/10.1162/imag.a.1101 (PMC12836396)",
-      "Quote": "The LABNIRS systems emit NIR light at three wavelengths, 780, 805, and 830 nm.",
-      "Note": "Also brochure C297-E089C p.3 (device-spec)."
-    },
-    "sampling_frequency": {
-      "Value": {
-        "Yale": 8.13,
-        "UCL": 12.34
-      },
-      "Confidence": "paper",
-      "Source": "https://doi.org/10.1162/imag.a.1101 (PMC12836396)",
-      "Quote": "Data were sampled at 8.13 Hz at Yale and 12.34 Hz at UCL.",
-      "Note": "UCL csv time column steps 0.081 s (=12.35 Hz) agree."
-    },
-    "path_length": {
-      "Value": {
-        "sd_distance_mm": {
-          "UCL": 30,
-          "Yale": "30 (head circ. >56.5 cm) or 27.5 (<56.5 cm)"
-        },
-        "dpf": null
-      },
-      "Confidence": "paper",
-      "Source": "https://doi.org/10.1162/imag.a.1101 (PMC12836396)",
-      "Quote": "Source and detectors were placed 3 cm apart at UCL, whilst Yale used distances of 3 cm for participants with head circumference greater than 56.5 cm, or 2.75 cm for a head circumference less than 56.5 cm.",
-      "Note": "No DPF stated."
-    }
-  },
   "Manufacturer": "Shimadzu",
   "ManufacturersModelName": "LABNIRS",
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."

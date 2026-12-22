@@ -20,13 +20,12 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1162_imag.a.1101.txt) says: \"fNIRS data were converted from optical densities to HbO2 and HHb using the modified Beer–Lambert Law ( Matcher et al., 1995) using the Shimadzu LABNIRS in-built software.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The Dryad release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities. The associated paper (doi:10.1162/imag.a.1101) states that optical densities were converted with the modified Beer-Lambert law in the Shimadzu LABNIRS software. The source does not state whether further processing was applied to the released files."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "2d263f964f",
-      "CodeURL": "https://github.com/nemarDatasets/nm000822/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the released Shimadzu LABNIRS CSV tables to BIDS-NIRS (SNIRF), without changing the values."
     }
   ],
   "SourceDatasets": [
@@ -51,5 +50,5 @@
     "NIH NIMH, R01 MH119430",
     "Yale-UCL Collaborative and the graduate exchange program"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }
