@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
-  "description": "This dataset contains fNIRS hyperscanning recordings of adult dyads viewing a partner's face either live over video or as a static photograph, with or without a face mask. Data were collected at Yale and UCL from 40 participants using Shimadzu LABNIRS systems. The release is a BIDS-NIRS (SNIRF) conversion of a public Dryad deposit and contains oxygenated and deoxygenated haemoglobin concentration changes.",
-  "methods_description": "Shimadzu LABNIRS continuous-wave fNIRS was recorded at both sites (780, 805 and 830 nm, 3 cm source-detector distance, 2.75 cm for smaller head sizes at Yale). Participants completed eight 2-minute runs crossing live versus static face presentation with mask on versus off. Haemoglobin concentration changes were computed with the modified Beer-Lambert law in the LABNIRS software.",
+  "description": "fNIRS hyperscanning recordings from 40 adult participants at Yale and UCL, collected during live video-mediated and static-photograph viewing of a partner's face, with and without a face mask. The release contains 179 SNIRF recordings (about 15.3 hours) of oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS from the public Dryad deposit. It supports investigation of face processing in online social interaction across two sites.",
+  "methods_description": "Shimadzu LABNIRS systems at both sites, with wavelengths of 780, 805 and 830 nm and a 3 cm source-detector distance (2.75 cm for smaller heads at Yale). Participants viewed a partner's face live over video or as a static photograph, with or without a mask, in eight 2-minute runs using a 30 s task and rest cycle. Optical densities were converted to HbO/HbR with the modified Beer-Lambert law in the LABNIRS software.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,10 @@
       "term": "social interaction"
     },
     {
-      "term": "video-mediated communication"
+      "term": "face mask"
     },
     {
-      "term": "hemoglobin"
+      "term": "video-mediated communication"
     }
   ],
   "related_identifiers": [
@@ -120,5 +120,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "936f9952e25e8eeb3bf29384fc8550c04cb0a124c8d11b96deb6ca9c8490dfd7"
+  "source_hash": "a6b4a771e1329c0ff68044793102e3c6cb0405ece9f665342e229b8d43c7ebff"
 }
