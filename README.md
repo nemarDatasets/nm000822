@@ -1,7 +1,5 @@
 # Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 fNIRS hyperscanning during live and video-mediated face viewing in adult dyads recorded at Yale and UCL. This NEMAR copy is a BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the public Dryad release.
 
 ## Dataset type: derivative
@@ -109,4 +107,6 @@ Associated paper: Investigating face processing in online interactions via UK-US
 
 ## Files
 
-`sub-*/nirs/` (recordings and sidecars), `participants.tsv`, `participants.json`, `task-faceviewing_events.json`, `dataset_description.json`, `CHANGES`, `LICENSE`, `sourcedata/` (provenance records only) and `derivatives/neuralreport/` (quality-control summary).
+This copy has no `sourcedata/` folder.
+
+`sub-*/nirs/` (recordings and sidecars), `participants.tsv`, `participants.json`, `task-faceviewing_events.json`, `dataset_description.json`, `CHANGES`, `LICENSE`, `derivatives/neuralreport/` (quality-control summary).

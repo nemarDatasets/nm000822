@@ -1,3 +1,6 @@
+1.0.24	2026-12-25
+	- README.md no longer lists a sourcedata/ folder; participants.json describes the actual subject labels. Recordings are unchanged.
+
 1.0.23	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Regenerated derivatives/neuralreport/ after the metadata edit in 1.0.22. Recordings are unchanged.
