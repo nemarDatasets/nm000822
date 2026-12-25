@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
-  "description": "This dataset contains fNIRS hyperscanning recordings of adult dyads viewing each other's faces, either live over video or as static photographs, with and without face masks. Data were collected at Yale and UCL from 40 participants using Shimadzu LABNIRS systems. It is a BIDS-NIRS (SNIRF) conversion of a public Dryad release and holds oxygenated and deoxygenated haemoglobin concentration changes.",
-  "methods_description": "Dyads were recorded at two sites (Yale and UCL) with Shimadzu LABNIRS systems at wavelengths of 780, 805 and 830 nm and a source-detector distance of 3 cm (2.75 cm for smaller heads at Yale). Participants completed eight 2-minute runs crossing live versus static face presentation with mask on or off. Optical densities were converted to HbO and HbR with the modified Beer-Lambert law in the LABNIRS software.",
+  "description": "fNIRS hyperscanning recordings of adult dyads at Yale and UCL during live video-mediated and static-photograph viewing of a partner's face, with and without a face mask. The dataset has 179 SNIRF recordings from 40 participants, about 15.3 hours in total. It contains oxygenated and deoxygenated haemoglobin concentration changes converted from Shimadzu LABNIRS output. It is a BIDS-NIRS conversion of the public Dryad release.",
+  "methods_description": "Data were recorded with Shimadzu LABNIRS systems at both sites, using wavelengths of 780, 805 and 830 nm and a 3 cm source-detector distance (2.75 cm for smaller heads at Yale). Each participant completed eight 2-minute runs crossing live or static face with mask on or off. Optical densities were converted to HbO/HbR with the modified Beer-Lambert law in the LABNIRS software.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,12 @@
       "term": "social interaction"
     },
     {
-      "term": "video-mediated communication"
+      "term": "face masks"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -119,5 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "895deb978e6bcd06b256296657fff99d933869b538a9296e518f29f5cb7beebe"
+  "source_hash": "15817138e309dabe2c505818a81a883e3f6be13422cc2ef645b4972d9acc5da3"
 }
