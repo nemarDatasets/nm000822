@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-22T18:51:48+00:00",
+  "generated_at": "2026-12-27T22:15:56+00:00",
   "dataset_id": "nm000822",
   "dataset_title": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
   "modality": "fnirs",
@@ -211,7 +211,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261222T185120Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261227T221546Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -229,36 +229,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "6669afe9048e14d3",
+      "cache_root": "049e82b0aa0430cc",
       "complete": true
     },
-    "generated_at": "2026-12-22T18:51:20+00:00",
-    "invocation_id": "e9aa8a96a60c4e2297edaeee165fe254",
+    "generated_at": "2026-12-27T22:15:46+00:00",
+    "invocation_id": "1bf02a442ecc45888cc22ab713ea1102",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00023098289966583252,
-        "overview": 0.0007378309965133667,
-        "data_volume": 0.001863047480583191,
-        "study_overview": 11.570838123559952,
-        "sensor3d": 0.00014697015285491943,
-        "events": 0.006498903036117554,
-        "evoked": 2.4437904357910156e-06,
-        "decoding": 2.2351741790771484e-06,
-        "drop_grid": 1.7285346984863281e-06,
-        "encoding": 2.2202730178833008e-06,
-        "connectivity": 1.2367963790893555e-06,
-        "config": 0.22065956890583038,
-        "runtime": 0.00013400614261627197
+        "verdict": 0.00044874846935272217,
+        "overview": 0.0012711286544799805,
+        "data_volume": 0.003389596939086914,
+        "study_overview": 0.47289322316646576,
+        "sensor3d": 0.00013737380504608154,
+        "events": 0.006405234336853027,
+        "evoked": 2.2202730178833008e-06,
+        "decoding": 2.086162567138672e-06,
+        "drop_grid": 1.9222497940063477e-06,
+        "encoding": 1.5795230865478516e-06,
+        "connectivity": 2.1010637283325195e-06,
+        "config": 0.005656108260154724,
+        "runtime": 0.0001262873411178589
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-22T18:51:20+00:00",
+      "recorded_at": "2026-12-27T22:15:46+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -266,19 +266,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 20.371133342385292,
-      "accounted_s": 13.101021990180016,
-      "overhead_s": 7.2701113522052765,
+      "total_s": 3.0632894039154053,
+      "accounted_s": 2.9412268102169037,
+      "overhead_s": 0.12206259369850159,
       "phases": {
-        "events loading (Study.run)": 0.5549445301294327,
-        "events url map": 0.043022215366363525,
-        "figures build": 0.0016116499900817871,
-        "verdict": 0.0001961737871170044,
-        "report + figures": 12.50124742090702
+        "events loading (Study.run)": 1.3368373960256577,
+        "events url map": 0.07500602304935455,
+        "figures build": 0.02866053581237793,
+        "verdict": 0.0003237128257751465,
+        "report + figures": 1.5003991425037384
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261222T185120Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261227T221546Z_validation.single.html"
   },
   "failures": []
 }
