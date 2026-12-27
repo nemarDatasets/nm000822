@@ -5,8 +5,8 @@ S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	n/a	good
 S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	n/a	good	
 S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	n/a	good	
 S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	n/a	good	
-S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	n/a	good	
-S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	n/a	good	
+S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	n/a	bad	one constant value in 52 % of the samples
+S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	n/a	bad	one constant value in 52 % of the samples
 S5_D5 hbo	NIRSCWHBO	S5	D5	n/a	n/a	good	
 S5_D5 hbr	NIRSCWHBR	S5	D5	n/a	n/a	good	
 S6_D6 hbo	NIRSCWHBO	S6	D6	n/a	n/a	good	
@@ -133,14 +133,14 @@ S66_D66 hbo	NIRSCWHBO	S66	D66	n/a	n/a	good
 S66_D66 hbr	NIRSCWHBR	S66	D66	n/a	n/a	good	
 S67_D67 hbo	NIRSCWHBO	S67	D67	n/a	n/a	good	
 S67_D67 hbr	NIRSCWHBR	S67	D67	n/a	n/a	good	
-S68_D68 hbo	NIRSCWHBO	S68	D68	n/a	n/a	good	
-S68_D68 hbr	NIRSCWHBR	S68	D68	n/a	n/a	good	
+S68_D68 hbo	NIRSCWHBO	S68	D68	n/a	n/a	bad	one constant value in 52 % of the samples
+S68_D68 hbr	NIRSCWHBR	S68	D68	n/a	n/a	bad	one constant value in 52 % of the samples
 S69_D69 hbo	NIRSCWHBO	S69	D69	n/a	n/a	good	
 S69_D69 hbr	NIRSCWHBR	S69	D69	n/a	n/a	good	
 S70_D70 hbo	NIRSCWHBO	S70	D70	n/a	n/a	good	
 S70_D70 hbr	NIRSCWHBR	S70	D70	n/a	n/a	good	
-S71_D71 hbo	NIRSCWHBO	S71	D71	n/a	n/a	good	
-S71_D71 hbr	NIRSCWHBR	S71	D71	n/a	n/a	good	
+S71_D71 hbo	NIRSCWHBO	S71	D71	n/a	n/a	bad	one constant value in 62 % of the samples
+S71_D71 hbr	NIRSCWHBR	S71	D71	n/a	n/a	bad	one constant value in 62 % of the samples
 S72_D72 hbo	NIRSCWHBO	S72	D72	n/a	n/a	good	
 S72_D72 hbr	NIRSCWHBR	S72	D72	n/a	n/a	good	
 S73_D73 hbo	NIRSCWHBO	S73	D73	n/a	n/a	bad	zero/flat signal for >=50% of samples

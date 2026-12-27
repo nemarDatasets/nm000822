@@ -1,4 +1,5 @@
 1.0.25	2026-12-27
+	- Marked six more channels of sub-CLS22 bad (S4_D4, S68_D68 and S71_D71), 42 in total, and described them in README.md.
 	- Marked 36 flat, partial-flat, or saturated-ceiling channels bad with status_description across 9 *_channels.tsv files.
 1.0.24	2026-12-25
 	- README.md no longer lists a sourcedata/ folder; participants.json describes the actual subject labels. Recordings are unchanged.

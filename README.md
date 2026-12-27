@@ -26,6 +26,8 @@ The sampling frequency is the inverse of the time step in the released files. At
 
 HbO and HbR channels are typed `NIRSCWHBO` and `NIRSCWHBR`. In 22 Yale recordings the released total haemoglobin (HbT) differs from HbO + HbR on some channels; those HbT channels are kept in a second data block (`/nirs/data2`) and listed as `MISC` channels (row counts above 256 and 268). MNE-Python reads the HbO/HbR block only.
 
+42 HbO and HbR channels in 9 UCL recordings are marked `bad` in `*_channels.tsv`, with the reason in `status_description`: each holds one constant value in more than half of its samples. In all 179 recordings, no channel marked `good` does.
+
 ## Units
 
 The source files, the source README and the paper call the values haemoglobin concentrations but give no unit, so `channels.tsv` gives `units` as `n/a` and the SNIRF files carry no `dataUnit`. The Shimadzu LABNIRS brochure (C297-E089) describes the output of this system as concentration change multiplied by path length, in mM cm. That is the likely unit, but the release does not confirm it. Do not treat the values as molar concentrations.
