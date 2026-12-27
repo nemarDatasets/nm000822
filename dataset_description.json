@@ -1,54 +1,54 @@
 {
-  "Name": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
-  "BIDSVersion": "1.10.0",
-  "DatasetType": "derivative",
-  "License": "CC0-1.0",
-  "Authors": [
-    "Hirsch, Joy",
-    "Hakim, Uzair",
-    "Noah, JA",
-    "Zhang, Xian",
-    "Gunasekaraa, N.",
-    "Hamilton, A.",
-    "Pinti, P.",
-    "Tachtsidis, Ilias"
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.5061/dryad.2ngf1vj10",
-    "https://doi.org/10.1162/imag.a.1101"
-  ],
-  "GeneratedBy": [
-    {
-      "Name": "Depositor processing (as released)",
-      "Description": "The Dryad release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities. The associated paper (doi:10.1162/imag.a.1101) states that optical densities were converted with the modified Beer-Lambert law in the Shimadzu LABNIRS software. The source README calls the released files unprocessed."
-    },
-    {
-      "Name": "fnirs_bids converter",
-      "Version": "2d263f964f",
-      "Description": "Conversion of the released Shimadzu LABNIRS CSV tables to BIDS-NIRS (SNIRF), without changing the values."
-    }
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.5061/dryad.2ngf1vj10",
-      "URL": "https://doi.org/10.5061/dryad.2ngf1vj10",
-      "Version": "6"
-    }
-  ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1162/imag.a.1101).",
-  "EthicsApprovals": [
-    "Ethics approval was granted by the Yale University Human Investigation Committee (HIC#: 1501015178) and the UCL Research Ethics Committee (5975/003)."
-  ],
-  "Funding": [
-    "Engineering and Physical Sciences Research Council, EP/S021930/1",
-    "Wellcome Trust, 212979/Z/18/Z",
-    "National Institute of Mental Health, 1R01MH111629-01",
-    "National Institute of Mental Health, 1R01MH107573-01A1",
-    "National Institute of Mental Health, 1R01MH119430-01",
-    "NIH NIMH, R01MH111629",
-    "NIH NIMH, R01MH107573",
-    "NIH NIMH, R01 MH119430",
-    "Yale-UCL Collaborative and the graduate exchange program"
-  ],
-  "Version": "1.0.24"
+    "Name": "Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "derivative",
+    "License": "CC0-1.0",
+    "Authors": [
+        "Hirsch, Joy",
+        "Hakim, Uzair",
+        "Noah, JA",
+        "Zhang, Xian",
+        "Gunasekaraa, N.",
+        "Hamilton, A.",
+        "Pinti, P.",
+        "Tachtsidis, Ilias"
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.5061/dryad.2ngf1vj10",
+        "https://doi.org/10.1162/imag.a.1101"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "Depositor processing (as released)",
+            "Description": "The Dryad release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities. The associated paper (doi:10.1162/imag.a.1101) states that optical densities were converted with the modified Beer-Lambert law in the Shimadzu LABNIRS software. The source README calls the released files unprocessed."
+        },
+        {
+            "Name": "fnirs_bids converter",
+            "Version": "2d263f964f",
+            "Description": "Conversion of the released Shimadzu LABNIRS CSV tables to BIDS-NIRS (SNIRF), without changing the values."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.5061/dryad.2ngf1vj10",
+            "URL": "https://doi.org/10.5061/dryad.2ngf1vj10",
+            "Version": "6"
+        }
+    ],
+    "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1162/imag.a.1101).",
+    "EthicsApprovals": [
+        "Ethics approval was granted by the Yale University Human Investigation Committee (HIC#: 1501015178) and the UCL Research Ethics Committee (5975/003)."
+    ],
+    "Funding": [
+        "Engineering and Physical Sciences Research Council, EP/S021930/1",
+        "Wellcome Trust, 212979/Z/18/Z",
+        "National Institute of Mental Health, 1R01MH111629-01",
+        "National Institute of Mental Health, 1R01MH107573-01A1",
+        "National Institute of Mental Health, 1R01MH119430-01",
+        "NIH NIMH, R01MH111629",
+        "NIH NIMH, R01MH107573",
+        "NIH NIMH, R01 MH119430",
+        "Yale-UCL Collaborative and the graduate exchange program"
+    ],
+    "Version": "1.0.25"
 }
