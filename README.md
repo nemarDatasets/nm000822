@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000822-blue)](https://doi.org/10.82901/nemar.nm000822)
+
 # Data from: Investigating face processing in online interactions via UK-US Hyperscanning using fNIRS.
 
 fNIRS hyperscanning during live and video-mediated face viewing in adult dyads recorded at Yale and UCL. This NEMAR copy is a BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the public Dryad release.
